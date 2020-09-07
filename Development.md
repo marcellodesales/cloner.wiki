@@ -3,7 +3,7 @@
 
 # Dev Environment
 
-* Follow [Golang setup](https://www.gopherguides.com/courses/preparing-your-environment-for-go-development/modules/setting-up-mac-linux/)
+* Follow [Go setup](https://www.gopherguides.com/courses/preparing-your-environment-for-go-development/modules/setting-up-mac-linux/)
 
 Considering your `GO_PATH` is `~/dev/go`, setup each new project independently if needed:
 
@@ -16,7 +16,7 @@ lrwxr-xr-x  1 mdesales  CORP\Domain Users  55 Sep  4 10:46
    /Users/marcellodesales/dev/github.com/marcellodesales/cloner
 ```
 
-# GOLand Setup
+# GOLand IDE Setup
 
 * Open Goland and open project as this repo
 * Go to `Preferences -> Go -> GOROOT` to setup the `Go SDK`
