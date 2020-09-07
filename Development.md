@@ -1,4 +1,4 @@
-* Following https://www.linode.com/docs/development/go/using-cobra/
+* Cobra: Following https://www.linode.com/docs/development/go/using-cobra/
 * Consider if you are using development directory at `~/dev/GIT_HOST/GIT_ORG/GIT_REPO`
 
 # Dev Environment
@@ -16,23 +16,10 @@ lrwxr-xr-x  1 mdesales  CORP\Domain Users  55 Sep  4 10:46
    /Users/marcellodesales/dev/github.com/marcellodesales/cloner
 ```
 
-* Created commands
+# GOLand Setup
 
-```console
-$ cobra add init
-config created at /Users/marcellodesales/dev/github.com/marcellodesales/cloner%
-
-$ cobra add git
-init created at /Users/marcellodesales/dev/github.com/marcellodesales/cloner%
-
-$ tree
-.
-├── LICENSE
-├── cmd
-│   ├── init.go
-│   ├── git.go
-└── main.go
-```
+* Open Goland and open project as this repo
+* Go to `Preferences -> Go -> GOROOT` to setup the `Go SDK`
 
 # Go Modules Setup
 
@@ -136,7 +123,27 @@ go: downloading golang.org/x/sys v0.0.0-20190215142949-d0b11bdaac8a
 go: extracting golang.org/x/sys v0.0.0-20190215142949-d0b11bdaac8a
 ```
 
-# Running Commands
+# Cobra CLI Development
+
+* Created commands
+
+```console
+$ cobra add init
+config created at /Users/marcellodesales/dev/github.com/marcellodesales/cloner%
+
+$ cobra add git
+init created at /Users/marcellodesales/dev/github.com/marcellodesales/cloner%
+
+$ tree
+.
+├── LICENSE
+├── cmd
+│   ├── init.go
+│   ├── git.go
+└── main.go
+```
+
+## Running Commands
 
 * Existing commands
 
