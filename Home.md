@@ -20,6 +20,8 @@ lrwxr-xr-x  1 mdesales  CORP\Domain Users  55 Sep  4 10:46
 
 * Open Goland and open project as this repo
 * Go to `Preferences -> Go -> GOROOT` to setup the `Go SDK`
+* Don't forget to use linters 
+  * https://denbeke.be/blog/programming/running-go-fmt-goimports-and-golangci-lint-on-save-with-goland/
 
 # Go Modules Setup
 
