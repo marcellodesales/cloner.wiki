@@ -22,6 +22,7 @@ lrwxr-xr-x  1 mdesales  CORP\Domain Users  55 Sep  4 10:46
 * Go to `Preferences -> Go -> GOROOT` to setup the `Go SDK`
 * Don't forget to use linters 
   * https://denbeke.be/blog/programming/running-go-fmt-goimports-and-golangci-lint-on-save-with-goland/
+  * `go-lint-ci` using brew for Goland to work: https://medium.com/better-programming/how-to-improve-code-quality-with-an-automatic-check-in-go-d18a5eb85f09
 
 # Go Modules Setup
 
