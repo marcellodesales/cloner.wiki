@@ -5,6 +5,13 @@
 
 * Follow [Go setup](https://www.gopherguides.com/courses/preparing-your-environment-for-go-development/modules/setting-up-mac-linux/)
 
+## Getting Started
+
+* https://go.dev/doc/tutorial/getting-started
+* https://web.archive.org/web/20200925134959/https://www.gopherguides.com/courses/preparing-your-environment-for-go-development/modules/setting-up-mac-linux/
+* https://go.dev/doc/code#Workspaces
+
+
 Considering your `GO_PATH` is `~/dev/go`, setup each new project independently if needed:
 
 ```console
