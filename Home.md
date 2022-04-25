@@ -11,7 +11,6 @@
 * https://web.archive.org/web/20200925134959/https://www.gopherguides.com/courses/preparing-your-environment-for-go-development/modules/setting-up-mac-linux/
 * https://go.dev/doc/code#Workspaces
 
-
 Considering your `GO_PATH` is `~/dev/go`, setup each new project independently if needed:
 
 ```console
@@ -30,6 +29,8 @@ lrwxr-xr-x  1 mdesales  CORP\Domain Users  55 Sep  4 10:46
 * Don't forget to use linters 
   * https://denbeke.be/blog/programming/running-go-fmt-goimports-and-golangci-lint-on-save-with-goland/
   * `go-lint-ci` using brew for Goland to work: https://medium.com/better-programming/how-to-improve-code-quality-with-an-automatic-check-in-go-d18a5eb85f09
+* Goland Generics Fix: `Go 1.18 Generics: Type any isn't properly supported: Cannot use ... (type string) as the type any `
+  * https://youtrack.jetbrains.com/issue/GO-12171
 
 # Go Modules Setup
 
